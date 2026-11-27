@@ -1,0 +1,9 @@
+# DealLens Black Friday 2026 — ignore build outputs and local tooling
+out/
+dist/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+# local screenshot staging (final shots live in screenshots/)
+shots-tmp/
